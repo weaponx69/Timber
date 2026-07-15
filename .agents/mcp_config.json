@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "Roblox_Studio": {
+      "command": "/home/brian/.var/app/org.vinegarhq.Vinegar/data/vinegar/kombucha/bin/wine",
+      "args": [
+        "/home/brian/.var/app/org.vinegarhq.Vinegar/data/vinegar/versions/version-4bb3958a2cde4efb/StudioMCP.exe",
+        "--stdio"
+      ],
+      "env": {
+        "WINEPREFIX": "/home/brian/.var/app/org.vinegarhq.Vinegar/data/vinegar/prefixes/studio"
+      }
+    }
+  }
+}
+
